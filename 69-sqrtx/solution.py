@@ -1,6 +1,6 @@
 # Sqrt(x)
 # Difficulty: Easy
-# Runtime: 3 ms
+# Runtime: 5 ms
 # Memory: 19.1 MB
 # https://leetcode.com/problems/sqrtx/
 
@@ -18,3 +18,4 @@ class Solution(object):
             else:
                 right = mid - 1
         return right
+        
