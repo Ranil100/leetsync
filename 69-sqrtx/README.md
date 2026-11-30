@@ -9,7 +9,7 @@ You must not use any built-in exponent function or operator.
 
 
  
-Example 1:
+OriginalPython3Example 1:
 
 Input: x = 4
 Output: 2
@@ -32,6 +32,6 @@ Constraints:
 ---
 
 **Difficulty:** Easy  
-**Runtime:** 3 ms  
+**Runtime:** 5 ms  
 **Memory:** 19.1 MB  
 **Link:** [LeetCode](https://leetcode.com/problems/sqrtx/)
