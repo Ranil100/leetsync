@@ -38,6 +38,6 @@ Follow up: Could you solve it without loops/recursion?
 ---
 
 **Difficulty:** Easy  
-**Runtime:** 4 ms  
-**Memory:** 19 MB  
+**Runtime:** 2 ms  
+**Memory:** 19.1 MB  
 **Link:** [LeetCode](https://leetcode.com/problems/power-of-two/)
